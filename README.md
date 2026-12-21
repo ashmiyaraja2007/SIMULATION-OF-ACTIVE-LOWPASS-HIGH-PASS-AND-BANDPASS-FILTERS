@@ -1,4 +1,4 @@
-# SIMULATION-OF-ACTIVE-LOWPASS-HIGH-PASS-AND-BANDPASS-FILTERS
+# SIMULATION-OF-ACTIVE-LOWPASS-HIGH-PASS-AND-BANDPASS-FILTERS.
 ## AIM : To Design and simulate the following circuits using LT-Spice
 a.	Active low pass filter
 b.	Active high pass filter
